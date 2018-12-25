@@ -1,6 +1,6 @@
 # User Guide
 
-## Intelligent Call Center
+## Intelligent CallCenter
 
 ### Content:
 1. Introduction
