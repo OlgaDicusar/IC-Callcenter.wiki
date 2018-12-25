@@ -40,6 +40,6 @@
 
 3.2.2 User Class 2 – User
 
-3.2.3 User Class 3 – Superviser
+3.2.3 User Class 3 – Supervisor
 
-3.2.4 User Class 4 – Recording Superviser
+3.2.4 User Class 4 – Recording Supervsor
