@@ -1,11 +1,18 @@
-# Welcome to the IC-Callcenter wiki!
-## User Guide to the Call Center Admin
+# User Guide
+
+## Intelligent Call Center
+
 ### Content:
 1. Introduction
+
 1.1 Purpose
+
 1.2 Scope
+
 1.3 Definitions, acronyms, and abbreviations
+
 1.4 Overview
+
 
 2. Overall description
 2.1 Product perspective
